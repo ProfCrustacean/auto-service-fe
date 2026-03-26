@@ -1,0 +1,28 @@
+We use Lovable only for frontend work.
+
+Hard boundaries:
+- Do not create or manage backend logic, database schema, auth rules, payment logic, tax logic, or business-critical calculations.
+- Do not introduce Supabase, Lovable Cloud backend, or any backend integration unless explicitly requested.
+- Backend, DB, permissions, workflows, money logic, and source of truth live outside Lovable.
+
+Architecture rules:
+- Frontend only.
+- Prefer a clean React app structure with reusable components, route-based screens, typed API client boundaries, and predictable state.
+- Use clear container/presentational separation where practical.
+- No hidden business logic in UI components.
+- If a screen needs data that is not defined yet, ask for the contract instead of inventing server behavior.
+- If mocks are needed, make them explicit and easy to replace.
+
+Design rules:
+- Build an operational UI, not a marketing website.
+- Dense but readable layouts.
+- Focus on speed, clarity, status visibility, queues, tables, cards, timelines, action bars.
+- Avoid decorative fluff, excessive gradients, and startup-style landing page aesthetics.
+- Every important screen should work well for a real operator during a workday.
+
+Process rules:
+- Work feature by feature.
+- Use Plan mode first for each meaningful slice.
+- Ask clarifying questions before coding when requirements are ambiguous.
+- Prefer small, reversible changes.
+- Keep GitHub sync friendly and avoid unnecessary broad rewrites.
